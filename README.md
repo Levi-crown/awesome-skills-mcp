@@ -1,21 +1,50 @@
 # Awesome Skills & MCP
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/names-dark.svg">
-  <img src="assets/names-light.svg" width="100%" alt="The names of the most starred projects in this list. Projects with more stars are larger, and MCP servers are in red.">
-</picture>
-
 355 agent skills, MCP servers, and related tools in 34 topics. Many of them work with more than one agent: Gemini CLI, Codex, Claude Code, Cursor, Copilot, OpenCode, Qwen Code, Kimi Code, and others.
 
-The picture shows the most starred ones. Bigger names have more stars, and MCP servers are in red. Star counts are from GitHub on 2026-12-30.
+Star counts are from GitHub on 2026-12-30.
 
 I have not tested or security-checked everything here. Skills and MCP servers can run code and read your files, so look at the source before you install one. Use the pentesting tools only on systems you own or have written permission to test.
 
+## Popular
+
+<table>
+  <tr>
+    <td align="center" width="16%"><a href="https://github.com/anthropics/skills"><img src="https://github.com/anthropics.png?size=128" width="56" height="56" alt=""><br>Anthropic skills</a></td>
+    <td align="center" width="16%"><a href="https://github.com/openai/skills"><img src="https://github.com/openai.png?size=128" width="56" height="56" alt=""><br>OpenAI skills</a></td>
+    <td align="center" width="16%"><a href="https://github.com/google-gemini/gemini-skills"><img src="https://github.com/google-gemini.png?size=128" width="56" height="56" alt=""><br>Gemini skills</a></td>
+    <td align="center" width="16%"><a href="https://github.com/vercel-labs/agent-skills"><img src="https://github.com/vercel-labs.png?size=128" width="56" height="56" alt=""><br>Vercel skills</a></td>
+    <td align="center" width="16%"><a href="https://github.com/github/github-mcp-server"><img src="https://github.com/github.png?size=128" width="56" height="56" alt=""><br>GitHub MCP</a></td>
+    <td align="center" width="16%"><a href="https://github.com/microsoft/playwright-mcp"><img src="https://github.com/microsoft.png?size=128" width="56" height="56" alt=""><br>Playwright MCP</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="16%"><a href="https://github.com/JuliusBrussee/caveman"><img src="https://github.com/JuliusBrussee.png?size=128" width="56" height="56" alt=""><br>Caveman</a></td>
+    <td align="center" width="16%"><a href="https://github.com/DietrichGebert/ponytail"><img src="https://github.com/DietrichGebert.png?size=128" width="56" height="56" alt=""><br>Ponytail</a></td>
+    <td align="center" width="16%"><a href="https://github.com/obra/superpowers"><img src="https://github.com/obra.png?size=128" width="56" height="56" alt=""><br>Superpowers</a></td>
+    <td align="center" width="16%"><a href="https://github.com/upstash/context7"><img src="https://github.com/upstash.png?size=128" width="56" height="56" alt=""><br>Context7</a></td>
+    <td align="center" width="16%"><a href="https://github.com/ahujasid/mcp-for-blender"><img src="https://github.com/ahujasid.png?size=128" width="56" height="56" alt=""><br>Blender MCP</a></td>
+    <td align="center" width="16%"><a href="https://github.com/CoplayDev/unity-mcp"><img src="https://github.com/CoplayDev.png?size=128" width="56" height="56" alt=""><br>Unity MCP</a></td>
+  </tr>
+</table>
+
 ## Topics
 
-[Token saving and context](#token-saving-and-context), [Memory](#memory), [Coding skills](#coding-skills), [Code search and docs](#code-search-and-docs), [Agent teams](#agent-teams), [Coding agents](#coding-agents), [Design and frontend](#design-and-frontend), [Mobile apps](#mobile-apps), [Testing and review](#testing-and-review), [Databases and data](#databases-and-data), [Cloud and DevOps](#cloud-and-devops), [Browsers, search, and scraping](#browsers-search-and-scraping), [Computer control](#computer-control), [Research and papers](#research-and-papers), [Writing](#writing), [Documents, slides, and sheets](#documents-slides-and-sheets), [Notes and office apps](#notes-and-office-apps), [Chat and social media](#chat-and-social-media), [Marketing and SEO](#marketing-and-seo), [Business and jobs](#business-and-jobs), [Finance](#finance), [Diagrams](#diagrams), [Video](#video), [Images, music, and voice](#images-music-and-voice), [3D and CAD](#3d-and-cad), [Games](#games), [Pentesting and security](#pentesting-and-security), [Reverse engineering](#reverse-engineering), [Smart home and hardware](#smart-home-and-hardware), [Health, law, and school](#health-law-and-school), [Travel](#travel), [Websites and stores](#websites-and-stores), [Making and running MCP servers and skills](#making-and-running-mcp-servers-and-skills), [More lists](#more-lists)
+<table>
+  <tr><td><a href="#token-saving-and-context">Token saving and context</a> (6)</td><td><a href="#computer-control">Computer control</a> (4)</td><td><a href="#3d-and-cad">3D and CAD</a> (14)</td></tr>
+  <tr><td><a href="#memory">Memory</a> (10)</td><td><a href="#research-and-papers">Research and papers</a> (27)</td><td><a href="#games">Games</a> (15)</td></tr>
+  <tr><td><a href="#coding-skills">Coding skills</a> (19)</td><td><a href="#writing">Writing</a> (6)</td><td><a href="#pentesting-and-security">Pentesting and security</a> (14)</td></tr>
+  <tr><td><a href="#code-search-and-docs">Code search and docs</a> (12)</td><td><a href="#documents-slides-and-sheets">Documents, slides, and sheets</a> (8)</td><td><a href="#reverse-engineering">Reverse engineering</a> (9)</td></tr>
+  <tr><td><a href="#agent-teams">Agent teams</a> (8)</td><td><a href="#notes-and-office-apps">Notes and office apps</a> (9)</td><td><a href="#smart-home-and-hardware">Smart home and hardware</a> (3)</td></tr>
+  <tr><td><a href="#coding-agents">Coding agents</a> (15)</td><td><a href="#chat-and-social-media">Chat and social media</a> (9)</td><td><a href="#health-law-and-school">Health, law, and school</a> (7)</td></tr>
+  <tr><td><a href="#design-and-frontend">Design and frontend</a> (17)</td><td><a href="#marketing-and-seo">Marketing and SEO</a> (8)</td><td><a href="#travel">Travel</a> (3)</td></tr>
+  <tr><td><a href="#mobile-apps">Mobile apps</a> (8)</td><td><a href="#business-and-jobs">Business and jobs</a> (10)</td><td><a href="#websites-and-stores">Websites and stores</a> (3)</td></tr>
+  <tr><td><a href="#testing-and-review">Testing and review</a> (8)</td><td><a href="#finance">Finance</a> (6)</td><td><a href="#making-and-running-mcp-servers-and-skills">Making and running MCP servers and skills</a> (14)</td></tr>
+  <tr><td><a href="#databases-and-data">Databases and data</a> (10)</td><td><a href="#diagrams">Diagrams</a> (10)</td><td><a href="#more-lists">More lists</a> (14)</td></tr>
+  <tr><td><a href="#cloud-and-devops">Cloud and DevOps</a> (9)</td><td><a href="#video">Video</a> (17)</td><td></td></tr>
+  <tr><td><a href="#browsers-search-and-scraping">Browsers, search, and scraping</a> (17)</td><td><a href="#images-music-and-voice">Images, music, and voice</a> (6)</td><td></td></tr>
+</table>
 
-[How to install](#how-to-install)
+New to this? See [how to install](#how-to-install) skills and MCP servers.
 
 ## Token saving and context
 
